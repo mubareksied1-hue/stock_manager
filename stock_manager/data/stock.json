@@ -1,0 +1,14 @@
+[
+  {
+    "id": "3ebf4a5f-bb03-4ca5-98df-703a2f4c31ef",
+    "name": "Fictional Blue Notebook",
+    "price": "4.50",
+    "quantity": 120
+  },
+  {
+    "id": "c9dbe7e7-a1cf-4f9a-948f-c2f3cc7a5f48",
+    "name": "Example USB Cable",
+    "price": "7.25",
+    "quantity": 75
+  }
+]
